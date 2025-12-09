@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "486094585711",
+    "project_id": "reservacion01-974b7",
+    "storage_bucket": "reservacion01-974b7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:486094585711:android:05f5434bd6c44526c6f29a",
+        "android_client_info": {
+          "package_name": "mx.com.virtualhand.reservacion01"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "486094585711-qoulioq0p07bmmm79mc24qpcuo2jqi0j.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "mx.com.virtualhand.reservacion01",
+            "certificate_hash": "efae15d3f62b7198a74afc70837f11255aaf663b"
+          }
+        },
+        {
+          "client_id": "486094585711-igogrmc9kdrsdigh251f5ijrnv4b8oig.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBBCXQ5r71QZ5mUnJ6h31TY2k3_dn5Xej8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "486094585711-fb4qsoh7maj1001pue0g2njkq06jeamv.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
