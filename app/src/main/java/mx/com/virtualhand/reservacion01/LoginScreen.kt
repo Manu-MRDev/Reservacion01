@@ -78,7 +78,7 @@ fun LoginScreen(nav: NavController) {
             Spacer(Modifier.height(12.dp))
 
             // Botón GitHub
-            Button(enabled = !loading, onClick = {
+            /*Button(enabled = !loading, onClick = {
                 error = null
                 loading = true
 
@@ -97,7 +97,7 @@ fun LoginScreen(nav: NavController) {
                     }
             }) {
                 Text(if (loading) "Ingresando…" else "Continuar con GitHub")
-            }
+            }*/
 
             // Mostrar error
             error?.let {

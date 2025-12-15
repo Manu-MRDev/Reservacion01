@@ -30,9 +30,6 @@ fun HomeScreen(nav: NavController) {
         CategoryUI("Pádel",        "2 canchas", Routes.Padel),
         CategoryUI("Tenis",        "6 canchas", Routes.Tenis),
         CategoryUI("Básquetbol",   "1 cancha",  Routes.Basquet),
-        CategoryUI("Squash",       "2 canchas", Routes.Squash),
-        CategoryUI("Vóleybol",     "1 cancha",  Routes.Voleybol),
-        CategoryUI("Estadio Tenis","1 cancha",  Routes.EstadioTenis),
     )
 
     Scaffold(
